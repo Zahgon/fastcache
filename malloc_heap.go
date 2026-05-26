@@ -3,10 +3,10 @@
 
 package fastcache
 
-func getChunk() []byte {
-	return make([]byte, chunkSize)
-}
+func getChunk() []byte { _ = "STUB: not implemented"; return nil }
 
 func putChunk(chunk []byte) {
+	_ = "STUB: not implemented"
 	// No-op.
+	return
 }
